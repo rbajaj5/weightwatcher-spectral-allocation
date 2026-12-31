@@ -1,0 +1,26 @@
+$ python -m unittest -v
+PyTorch is available but CUDA is not. Defaulting to SciPy for SVD
+Import error , reetting to svd accurate methods
+test_malformed_measurements_fail (test_optimizer.TestFeedback.test_malformed_measurements_fail) ... ok
+test_rank_ratio_and_saturation (test_optimizer.TestFeedback.test_rank_ratio_and_saturation) ... ok
+test_fp64_svd_oracle (test_optimizer.TestMuon.test_fp64_svd_oracle) ... ok
+test_native_pytorch_update (test_optimizer.TestMuon.test_native_pytorch_update) ... ok
+test_orthogonal_equivariance (test_optimizer.TestMuon.test_orthogonal_equivariance) ... ok
+test_reallocate_original_leading_modes (test_optimizer.TestMuon.test_reallocate_original_leading_modes) ... ok
+test_zero_update (test_optimizer.TestMuon.test_zero_update) ... ok
+test_measurement_changes_only_target_gate (test_training.TestTraining.test_measurement_changes_only_target_gate) ... ok
+test_no_future_context (test_training.TestTraining.test_no_future_context) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.916s
+
+OK
+
+$ python verify.py results
+PASS: 24 tuning runs, 60 test runs, 2560 readings
+
+$ python rerun.py --method live --seed 102
+PyTorch is available but CUDA is not. Defaulting to SciPy for SVD
+Import error , reetting to svd accurate methods
+Cross-entropy, recorded and rerun 2.0411012914506492 2.0411012914506492
+PASS: all non-timing fields and traces match. Final SHA-256 d825e9b9fe26c0b7f4c44f4b457815f4be8e9e14ff7ddc950ee5304865f3fe0d
